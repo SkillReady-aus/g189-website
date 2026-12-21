@@ -1,6 +1,6 @@
 (function(){
   // Optional form service endpoint (e.g. Formspree). Leave empty to use the email fallback.
-  var FORM_ENDPOINT='https://g189-enquiry.g189training.workers.dev';
+  var FORM_ENDPOINT='https://live.skillready.com.au/api/public/enquiry'; // Live: makes a Lead (source website) and emails info@g189.com.au
   var t=document.querySelector('.nav__toggle'),l=document.getElementById('navlinks');
   if(t&&l){
     t.addEventListener('click',function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o)});
