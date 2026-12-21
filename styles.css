@@ -280,3 +280,11 @@ p{margin:0 0 1em}
 .modes--locs{grid-template-columns:repeat(4,1fr)}
 @media (max-width:1100px){.modes--locs{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.modes--locs{grid-template-columns:1fr}}
+
+/* TL;DR summary box */
+.tldr-band{background:var(--ink);padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.tldr{max-width:70ch;border-left:4px solid var(--amber);background:var(--panel);border-radius:0 var(--r) var(--r) 0;padding:.9rem 1.1rem}
+.tldr__k{margin:0 0 .35rem;font-family:'Poppins',sans-serif;font-weight:800;letter-spacing:.08em;font-size:var(--fs-xs);color:var(--amber)}
+.tldr ul{margin:0;padding:0;list-style:none;display:grid;gap:.45rem}
+.tldr li{color:var(--text);font-size:1rem;line-height:1.5}
+.tldr b{color:#fff}
